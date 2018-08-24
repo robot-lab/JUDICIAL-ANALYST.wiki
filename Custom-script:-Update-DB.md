@@ -18,5 +18,5 @@
 **_some remarks:_**
 * we use a password because you can upload a lot of big files, but our system can't work with then at this moment
 * if you use API for loading you can get an error because we use an csrf security
-* the base updating is not a fast operating so please wait some time and don't close ppage
+* the base updating is not a fast operation so please wait some time and don't close ppage
 * be careful and report of all bugs that you find :)
