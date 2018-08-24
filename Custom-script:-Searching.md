@@ -2,7 +2,7 @@
 1. Open our main page **http:// [  url  ] /**
 2. Find a search form
 3. Type in a search request in a following manner:
-* **it has a special input format**
+* **It has a special input format**
 * The first position must be the word _"Статья"_
 * The second position must be one number - the number of this article.
 * The third position must be a phrase: the name of the legal document, for example _"гражданский кодекс"_ or _"гк"_.
