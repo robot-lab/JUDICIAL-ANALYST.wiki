@@ -1,5 +1,5 @@
 **_updateing steps_**
-1. you can open our main page **http:// [  url  ] /update**
+1. you can open update main page **http:// [  url  ] /update**
 2. you can see on it a file loading form
 3. for uploading you must enter a correct password (admins of service know it)
 4. you can choose a file of special format:
