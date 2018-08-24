@@ -1,21 +1,21 @@
-**_searching steps_**
-1. you can open our main page **http:// [  url  ] /**
-2. you can see on it a search form
-3. you can type there a search request in a special form:
+**_Search steps_**
+1. Open our main page **http:// [  url  ] /**
+2. Find a search form
+3. Type in a search request in a following manner:
 * **it has a special input format**
-* on the first position of this request will be a word _"Статья"_
-* at the second position there will be one number - number of this article
-* at third position will be a phrase - name of the legal document for example _"гражданский кодекс"_ or _"гк"_
-* at all this request will be such as: _"Статья 200 гражданского кодекса"_
-* if your request will be in another format you will see a text under search form: _"We don't find anything..."_, actually you can see this phrase if our system can't find your request(we don't have any information in our base for this request) 
-4. after what you can push a button called search
-5. then you will be redirect to the page with list of the links to judgment there mentioned this search request
-6. you can open any link there to see a full text of this judgment
-7. the phrase of your search will be dyed red
+* The first position must be the word _"Статья"_
+* The second position must be one number - the number of this article.
+* The third position must be a phrase: the name of the legal document, for example _"гражданский кодекс"_ or _"гк"_.
+* The whole request is going to look like this: _"Статья 200 гражданского кодекса"_.
+* If you don't follow the format you will see a text under the search form: _"We didn't find anything..."_. You will see this phrase if our system can't find anything on your request.
+4. Now you can push a search button. 
+5. You will be redirected to the page with a list of links to courts' opinions which were mentioned in your search request.
+6. To see a full text of the court opinion you can simply open any link. 
+7. The requested phrase will be highlighted in red. 
 
 
-**_some remarks:_**
-* we have a unique links for each result so you can use it twice or more times
+**_Some remarks:_**
+* We have unique links for each result so you can use them several times. 
 * if you use API for searching - you can get an error because you write incorrect date in link
-* if base updated - number of judgment will be more than early
-* be careful and report of all bugs that you find :)
+* If the base is updated - the number of opinions will increase. 
+* Be careful and report all bugs that you can find :)
