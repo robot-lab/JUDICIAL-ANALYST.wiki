@@ -1,22 +1,22 @@
-**_updateing steps_**
-1. you can open update main page **http:// [  url  ] /update**
-2. you can see on it a file loading form
-3. for uploading you must enter a correct password (admins of service know it)
-4. you can choose a file of special format:
+**_Updating_**
+1. Open the update page: **http:// [  url  ] /update**
+2. Find a file loading form.
+3. To upload a file you must enter a correct password (which is owned by admins of the service) 
+4. The file must be of a certain format:
 * **it has a special format**
-* it must get in self only judgments text
-* an delimiter after each judgment:
+* It must contain only texts of opinions.
+* Each opinion must be separated with a delimeter:
 '------------------------------------------------------------------'
-* the file will be in cp1251 encodeing
-* if your file will be in another format you will get an error after its uploading if you write correct password to do it
-5. after what you can push a button called upload
-6. if your password was wrong your page remains the same
-7. if file was in wrong format - there will be a text of error
-8. if everything goes well you will be redirect to the search page
+* The file must be in cp1251 encoding.
+* If your file is of another format you will get an error.
+5. Push the upload button.
+6. If your password was wrong the page will remain the same.
+7. If a file was of a wrong format you will get an error.
+8. If everything goes well you will be redirected to the search page.
 
 
-**_some remarks:_**
-* we use a password because you can upload a lot of big files, but our system can't work with then at this moment
-* if you use API for loading you can get an error because we use an csrf security
-* the base updating is not a fast operation so please wait some time and don't close ppage
-* be careful and report of all bugs that you find :)
+**_Some remarks:_**
+* We use a password because you can upload a lot of big files, but our system can't work with them at this moment.
+* If you use API for loading files you can get an error, because we use a csrf security.
+* An update of the base is not a fast operation, so please wait for some time and don't close the page.
+* Be careful and report all bugs that you can find :)
