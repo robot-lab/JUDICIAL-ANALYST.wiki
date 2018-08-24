@@ -10,7 +10,7 @@
 * if your request will be in another format you will see a text under search form: _"We don't find anything..."_, actually you can see this phrase if our system can't find your request(we don't have any information in our base for this request) 
 4. after what you can push a button called search
 5. then you will be redirect to the page with list of the links to judgment there mentioned this search request
-6. you can open any link here to saw a full text of this judgment
+6. you can open any link there to see a full text of this judgment
 7. the phrase of your search will be dyed red
 
 
