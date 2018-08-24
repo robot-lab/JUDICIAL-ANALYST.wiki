@@ -16,6 +16,6 @@
 
 **_Some remarks:_**
 * We have unique links for each result so you can use them several times. 
-* if you use API for searching - you can get an error because you write incorrect date in link
+* If you use API for searching you can get an error, because you may write incorrect data in link.
 * If the base is updated - the number of opinions will increase. 
 * Be careful and report all bugs that you can find :)
