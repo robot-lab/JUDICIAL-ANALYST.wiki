@@ -1,3 +1,4 @@
+**_searching steps_**
 1. you can open our main page **http:// [  url  ] /**
 2. you can see on it a search form
 3. you can type there a search request in a special form:
