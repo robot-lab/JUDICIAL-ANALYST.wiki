@@ -4,6 +4,7 @@
 3. To upload a file you must enter a correct password (which is owned by admins of the service) 
 4. The file must be of a certain format:
 * **It has a special format**
+* It's name must be written in English in Unicode codding
 * It must contain only texts of opinions.
 * Each opinion must be separated with a delimeter:
 '------------------------------------------------------------------'
