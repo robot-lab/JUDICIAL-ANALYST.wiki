@@ -11,6 +11,7 @@
 '------------------------------------------------------------------'
 * The file must be in cp1251 encoding.
 * If your file is of another format you will get an error.
+* If your file is bigger than 99 MB you will get an error 413 from nginx 
 5. Push the upload button.
 6. If your password was wrong the page will remain the same.
 7. If a file was of a wrong format you will get an error.
