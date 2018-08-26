@@ -5,6 +5,7 @@
 4. The file must be of a certain format:
 * **It has a special format**
 * It's name must be written in English in Unicode codding
+* It's size must be under 99 MB
 * It must contain only texts of opinions.
 * Each opinion must be separated with a delimeter:
 '------------------------------------------------------------------'
